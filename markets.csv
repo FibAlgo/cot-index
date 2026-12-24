@@ -1,0 +1,41 @@
+code,slug,market,market_zh,group,exchange
+088691,gold,Gold,黄金,metals,COMEX
+084691,silver,Silver,白银,metals,COMEX
+085692,copper,Copper,铜,metals,COMEX
+076651,platinum,Platinum,铂金,metals,NYMEX
+075651,palladium,Palladium,钯金,metals,NYMEX
+099741,euro,Euro,欧元,currencies,CME
+096742,british-pound,British pound,英镑,currencies,CME
+097741,japanese-yen,Japanese yen,日元,currencies,CME
+092741,swiss-franc,Swiss franc,瑞士法郎,currencies,CME
+090741,canadian-dollar,Canadian dollar,加元,currencies,CME
+232741,australian-dollar,Australian dollar,澳元,currencies,CME
+112741,new-zealand-dollar,New Zealand dollar,新西兰元,currencies,CME
+095741,mexican-peso,Mexican peso,墨西哥比索,currencies,CME
+098662,us-dollar-index,US Dollar Index,美元指数,currencies,ICE
+13874A,sp-500,E-mini S&P 500,E-mini 标普 500,stock indexes,CME
+209742,nasdaq-100,E-mini Nasdaq-100,E-mini 纳斯达克 100,stock indexes,CME
+124603,dow-jones,E-mini Dow Jones,E-mini 道琼斯,stock indexes,CBOT
+239742,russell-2000,E-mini Russell 2000,E-mini 罗素 2000,stock indexes,CME
+1170E1,vix,VIX,VIX 波动率指数,stock indexes,CFE
+133741,bitcoin,Bitcoin,比特币,crypto,CME
+146021,ethereum,Ether (Ethereum),以太币 (Ethereum),crypto,CME
+067651,crude-oil,WTI crude oil,WTI 原油,energy,NYMEX
+023651,natural-gas,Natural gas,天然气,energy,NYMEX
+111659,gasoline,Gasoline (RBOB),RBOB 汽油,energy,NYMEX
+022651,heating-oil,Heating oil (ULSD),取暖油 (ULSD),energy,NYMEX
+042601,2-year-note,2-year Treasury note,2 年期美国国债,Treasuries,CBOT
+044601,5-year-note,5-year Treasury note,5 年期美国国债,Treasuries,CBOT
+043602,10-year-note,10-year Treasury note,10 年期美国国债,Treasuries,CBOT
+020601,30-year-bond,30-year Treasury bond,30 年期美国国债,Treasuries,CBOT
+002602,corn,Corn,玉米,grains,CBOT
+001602,wheat,Wheat,小麦,grains,CBOT
+005602,soybeans,Soybeans,大豆,grains,CBOT
+007601,soybean-oil,Soybean oil,豆油,grains,CBOT
+026603,soybean-meal,Soybean meal,豆粕,grains,CBOT
+083731,coffee,Coffee,咖啡,softs and livestock,ICE
+080732,sugar,Sugar,原糖,softs and livestock,ICE
+073732,cocoa,Cocoa,可可,softs and livestock,ICE
+033661,cotton,Cotton,棉花,softs and livestock,ICE
+057642,live-cattle,Live cattle,活牛,softs and livestock,CME
+054642,lean-hogs,Lean hogs,瘦肉猪,softs and livestock,CME

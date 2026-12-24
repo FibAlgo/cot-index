@@ -1,0 +1,39 @@
+name: Update
+
+on:
+  schedule:
+    # The CFTC publishes at 3:30 p.m. in New York: 20:30 UTC in winter, 19:30 in summer. Without a new report nothing changes.
+    - cron: '41 19-22 * * 1-5'
+    - cron: '56 19,20 * * 1-5'
+    - cron: '23 6 * * 2-6'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Write every file again
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the newest report
+        shell: bash
+        run: python3 update.py ${{ inputs.force && '--force' || '' }} | tee "$RUNNER_TEMP/message"
+      - name: Test
+        run: python3 -m unittest
+      - name: Commit
+        run: |
+          git add --all data charts README.md README.zh-CN.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --message "$(tail -n 1 "$RUNNER_TEMP/message")"
+          git push
