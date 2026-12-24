@@ -17,6 +17,14 @@
 </picture>
 <!-- gold:end -->
 
+## 在 Claude 或 Codex 中使用
+
+[`skills/cot-index`](skills/cot-index/SKILL.md) 是一个 AI 助手技能（skill）。安装后直接问“黄金的 COT 指数是多少？”，助手会读取本仓库的最新数据，给出数值和报告日期，而不是凭记忆回答。它不提供买卖建议。
+
+- **Claude Code 和 Codex**（需要 Node.js）：`npx skills add FibAlgo/cot-index`。加上 `-g`，所有项目都能使用。
+- **Codex**（不用 Node.js）：输入 `$skill-installer https://github.com/FibAlgo/cot-index/tree/main/skills/cot-index`
+- **Claude Code**（不用 Node.js）：把 [`SKILL.md`](skills/cot-index/SKILL.md) 保存为 `~/.claude/skills/cot-index/SKILL.md`
+
 ## 按周计算，不按报告份数
 
 自 2026 年 12 月 16 日起，CFTC 的持仓报告从每周一份改为[每周两份](https://www.cftc.gov/PressRoom/PressReleases/9336-26)。如果代码把“最近 52 份报告”当作一年，实际窗口会逐渐缩短到半年：

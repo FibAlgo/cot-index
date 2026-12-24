@@ -17,6 +17,14 @@ The COT index (0 to 100) of gold and 39 other futures markets, from the CFTC's C
 </picture>
 <!-- gold:end -->
 
+## Ask Claude or Codex
+
+The skill in [`skills/cot-index`](skills/cot-index/SKILL.md) lets an AI assistant answer "What's the COT index for gold?" with the newest number and report date from this repository instead of from memory. It gives no buy or sell calls.
+
+- **Claude Code and Codex**, with Node.js: `npx skills add FibAlgo/cot-index`. Add `-g` to use it in every project.
+- **Codex**, without Node.js: type `$skill-installer https://github.com/FibAlgo/cot-index/tree/main/skills/cot-index`
+- **Claude Code**, without Node.js: save [`SKILL.md`](skills/cot-index/SKILL.md) as `~/.claude/skills/cot-index/SKILL.md`
+
 ## Weeks, not reports
 
 Since December 16, 2026 the CFTC has published [two reports a week](https://www.cftc.gov/PressRoom/PressReleases/9336-26) instead of one. Code that treats the last 52 reports as one year will cover only half a year by June 2027:
