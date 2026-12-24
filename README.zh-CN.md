@@ -168,4 +168,4 @@ cot_index(dates, net, weeks=52)  # 每份报告对应一个 0 到 100 的值
 
 由 FibAlgo 制作。我们网站上的英文页面：[40 个市场的图表](https://fibalgo.com/tools/cot-report?utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme-zh) · [COT 指数教程](https://fibalgo.com/education/cot-index?utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme-zh)
 
-另有 29 个免费的 TradingView 指标（订单块、FVG、流动性扫荡、威科夫等），[注册免费的 FibAlgo 账号](https://fibalgo.com/zh/signup?plan=basic&utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme-zh-signup)即可使用。
+我们有 35 个免费的 TradingView 指标（订单块、FVG、流动性扫荡、威科夫等），[注册免费的 FibAlgo 账号](https://fibalgo.com/zh/signup?plan=basic&utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme-zh-signup)即可使用。
