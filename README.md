@@ -9,9 +9,9 @@ The COT index (0 to 100) of gold and 39 other futures markets, from the CFTC's C
 ## Gold
 
 <!-- gold:start -->
-**Gold on December 21, 2026: 52-week COT index 18.6 out of 100.** Large speculators were net long 169,813 contracts, a change of +1,256 since December 16, 2026. In the last 52 weeks their net position was lowest on December 1, 2026 and highest on January 13, 2026.
+Since December 16, 2026, the CFTC publishes [two COT reports a week](https://www.cftc.gov/PressRoom/PressReleases/9336-26) instead of one: Monday's positions and Wednesday's, each two days later.
 
-New since December 16, 2026: the CFTC publishes [two COT reports a week](https://www.cftc.gov/PressRoom/PressReleases/9336-26), Monday's positions on Wednesday and Wednesday's on Friday.
+**Gold on December 21, 2026: 52-week COT index 18.6 out of 100.** Large speculators were net long 169,813 contracts, a change of +1,256 since December 16, 2026. In the last 52 weeks their net position was lowest on December 1, 2026 and highest on January 13, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/gold-dark.svg">
