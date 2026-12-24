@@ -4,7 +4,7 @@
 
 The COT index (0 to 100) of gold and 39 other futures markets, from the CFTC's Commitments of Traders report. A GitHub Action adds each new report. History in CSV and JSON goes back to October 1992 for the oldest markets. The calculation is one Python file without dependencies.
 
-**In our test, an extreme reading was not a signal.** The index of eight currency futures entered the extreme zone 502 times, the first time in October 1995. The expected turn followed 48.0% of the time. On random dates it was 50.0%. Gold was not tested. [See the test](#does-an-extreme-reading-call-the-turn).
+**In our test, an extreme reading was not a signal.** We tested eight currency futures one by one. Their commercial COT indexes entered the extreme zone (0–10 or 90–100) 502 times, the first time in October 1995. After 13 weeks, the currency moved the expected way (up after 90–100, down after 0–10) 48.0% of the time. On random dates it was 50.0%. Gold was not tested. [See the test](#does-an-extreme-reading-call-the-turn).
 
 ## Gold
 
