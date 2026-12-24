@@ -137,13 +137,13 @@ def gold_part(lines, zh):
     low, high = min(year, key=lambda line: line['spec_net']), max(year, key=lambda line: line['spec_net'])
     net, change, index = now['spec_net'], now['spec_net'] - before['spec_net'], show(now['spec_index_52w'])
     if zh:
-        words = '**黄金（截至 %s）：52 周 COT 指数为 %s。** 大型投机者净%s头 %s 手，净持仓较 %s%s %s 手。近 52 周净持仓最低为 %s 手（%s），最高为 %s 手（%s）。' % (
+        words = '**黄金（截至 %s）：52 周 COT 指数为 %s（范围 0–100）。** 大型投机者净%s头 %s 手，净持仓较 %s%s %s 手。近 52 周净持仓最低点在 %s，最高点在 %s。\n\n2026 年 12 月 16 日起，CFTC [每周公布两次](https://www.cftc.gov/PressRoom/PressReleases/9336-26)：周三公布周一的持仓，周五公布周三的持仓。' % (
             say(now['date'], zh), index, '多' if net >= 0 else '空', format(abs(net), ','), say(before['date'], zh), '增加' if change >= 0 else '减少', format(abs(change), ','),
-            format(low['spec_net'], ','), say(low['date'], zh), format(high['spec_net'], ','), say(high['date'], zh))
+            say(low['date'], zh), say(high['date'], zh))
     else:
-        words = '**Gold on %s: 52-week COT index %s.** Large speculators were net %s %s contracts, a change of %s since %s. In the last 52 weeks their net position was lowest on %s (%s) and highest on %s (%s).' % (
+        words = '**Gold on %s: 52-week COT index %s out of 100.** Large speculators were net %s %s contracts, a change of %s since %s. In the last 52 weeks their net position was lowest on %s and highest on %s.\n\nNew since December 16, 2026: the CFTC publishes [two COT reports a week](https://www.cftc.gov/PressRoom/PressReleases/9336-26), Monday\'s positions on Wednesday and Wednesday\'s on Friday.' % (
             say(now['date'], zh), index, 'long' if net >= 0 else 'short', format(abs(net), ','), format(change, '+,'), say(before['date'], zh),
-            say(low['date'], zh), format(low['spec_net'], ','), say(high['date'], zh), format(high['spec_net'], ','))
+            say(low['date'], zh), say(high['date'], zh))
     end = '-zh' if zh else ''
     alt = '黄金：大型投机者净持仓与 52 周 COT 指数，近三年' if zh else 'Gold: net position of large speculators and its 52-week COT index over the last three years'
     return words + '\n\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="charts/gold%s-dark.svg">\n  <img src="charts/gold%s-light.svg" width="720" alt="%s">\n</picture>' % (end, end, alt)

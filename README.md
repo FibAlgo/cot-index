@@ -4,12 +4,14 @@
 
 The COT index (0 to 100) of gold and 39 other futures markets, from the CFTC's Commitments of Traders report. A GitHub Action adds each new report. History in CSV and JSON goes back to October 1992 for the oldest markets. The calculation is one Python file without dependencies.
 
-**In our test, an extreme reading was not a signal.** The index of eight currency futures entered the extreme zone 502 times, the first time in October 1995. The expected turn followed 48.0% of the time. The same signals moved to other dates were right 50.0% of the time on average. Gold was not tested. [See the test](#does-an-extreme-reading-call-the-turn).
+**In our test, an extreme reading was not a signal.** The index of eight currency futures entered the extreme zone 502 times, the first time in October 1995. The expected turn followed 48.0% of the time. On random dates it was 50.0%. Gold was not tested. [See the test](#does-an-extreme-reading-call-the-turn).
 
 ## Gold
 
 <!-- gold:start -->
-**Gold on December 21, 2026: 52-week COT index 18.6.** Large speculators were net long 169,813 contracts, a change of +1,256 since December 16, 2026. In the last 52 weeks their net position was lowest on December 1, 2026 (151,238) and highest on January 13, 2026 (251,238).
+**Gold on December 21, 2026: 52-week COT index 18.6 out of 100.** Large speculators were net long 169,813 contracts, a change of +1,256 since December 16, 2026. In the last 52 weeks their net position was lowest on December 1, 2026 and highest on January 13, 2026.
+
+New since December 16, 2026: the CFTC publishes [two COT reports a week](https://www.cftc.gov/PressRoom/PressReleases/9336-26), Monday's positions on Wednesday and Wednesday's on Friday.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/gold-dark.svg">
