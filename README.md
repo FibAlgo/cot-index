@@ -157,3 +157,5 @@ The code is under the [MIT license](LICENSE), the CFTC's data is in the public d
 ---
 
 Made by FibAlgo. On our site: [the 40 markets with charts](https://fibalgo.com/tools/cot-report?utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme) · [a guide to the COT index](https://fibalgo.com/education/cot-index?utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme)
+
+29 free TradingView indicators (order blocks, fair value gaps, liquidity, Wyckoff) open with a [free FibAlgo account](https://fibalgo.com/signup?plan=basic&utm_source=github&utm_medium=referral&utm_campaign=cot-index&utm_content=readme-signup).
